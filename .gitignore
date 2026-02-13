@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Environment files (contain secrets)
+.env
+.env.local
+.env.*.local
+
+# Firebase service account keys
+service-account.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# OS
+Thumbs.db
+nul
+
+# Claude Code
+.claude/
+
+# Docker volumes
+.docker/
+
+# Firebase
+.firebase/
+.firebaserc
+
+# Original WindowPet reference (not part of this project)
+WindowPet/
